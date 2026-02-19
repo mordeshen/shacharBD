@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>יומהולדת אליה! 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Confetti canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="balloon balloon-1">🎈</div>
+      <div class="balloon balloon-2">🎈</div>
+      <div class="balloon balloon-3">🎈</div>
+      <div class="header-content">
+        <h1 class="title">🎉 יומהולדת אליה 🎉</h1>
+        <p class="subtitle">בואו נארגן את המסיבה הכי שווה!</p>
+        <div class="countdown" id="countdown"></div>
+      </div>
+    </header>
+
+    <!-- Category Tabs -->
+    <div class="tabs">
+      <button class="tab active" data-category="gifts">
+        <span class="tab-icon">🎁</span>
+        <span class="tab-label">מתנות</span>
+        <span class="tab-count" id="count-gifts">0</span>
+      </button>
+      <button class="tab" data-category="groceries">
+        <span class="tab-icon">🛒</span>
+        <span class="tab-label">מצרכים</span>
+        <span class="tab-count" id="count-groceries">0</span>
+      </button>
+      <button class="tab" data-category="supplies">
+        <span class="tab-icon">🎪</span>
+        <span class="tab-label">ציוד להביא</span>
+        <span class="tab-count" id="count-supplies">0</span>
+      </button>
+    </div>
+
+    <!-- Add Item Form -->
+    <div class="add-form">
+      <div class="form-row">
+        <input type="text" id="item-text" class="input" placeholder="מה צריך?" autofocus>
+        <input type="text" id="item-assignee" class="input input-small" placeholder="מי אחראי? (אופציונלי)">
+        <button id="add-btn" class="btn-add">
+          <span>הוסף</span>
+          <span class="btn-icon">+</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-section">
+      <div class="progress-info">
+        <span id="progress-text">0 מתוך 0 הושלמו</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- Items List -->
+    <div class="items-list" id="items-list">
+      <!-- Items rendered here -->
+    </div>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="empty-state" style="display:none;">
+      <div class="empty-icon">📝</div>
+      <p>הרשימה ריקה! הוסיפו פריטים חדשים</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
